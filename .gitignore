@@ -1,0 +1,5 @@
+/.venv
+.env
+plan.md
+arxiv.zip
+arxiv-metadata-oai-snapshot.json

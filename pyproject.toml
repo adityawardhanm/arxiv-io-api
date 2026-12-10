@@ -1,0 +1,10 @@
+[project]
+name = "arxiv-io-api"
+version = "0.1.0"
+requires-python = ">=3.12"
+dependencies = [
+    "kaggle>=2.2.5",
+    "psycopg[binary]>=3.3.10",
+    "python-dotenv>=1.2.4",
+    "six>=1.17.0",
+]
